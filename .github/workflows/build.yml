@@ -1,0 +1,1 @@
+x build -p rustudio-android --platform android --arch arm64 --format apk
